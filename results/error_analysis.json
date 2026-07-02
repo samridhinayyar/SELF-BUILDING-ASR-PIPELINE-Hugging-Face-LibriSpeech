@@ -1,0 +1,223 @@
+{
+  "6930-75918-0000": {
+    "ground_truth": "CONCORD RETURNED TO ITS PLACE AMIDST THE TENTS",
+    "prediction": "CONCORD RETURNED TO ITS PLACE AMIDST THE TENTS.",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0001": {
+    "ground_truth": "THE ENGLISH FORWARDED TO THE FRENCH BASKETS OF FLOWERS OF WHICH THEY HAD MADE A PLENTIFUL PROVISION TO GREET THE ARRIVAL OF THE YOUNG PRINCESS THE FRENCH IN RETURN INVITED THE ENGLISH TO A SUPPER WHICH WAS TO BE GIVEN THE NEXT DAY",
+    "prediction": "THE ENGLISH VOTED TO THE FRENCH BASKETS OF FLOWERS OF WHICH THEY HAD MADE A PLENTIFUL PROVISION TO GREET THE ARRIVAL OF THE YOUNG PRINCESS. THE FRENCH, IN RETURN, INVITED THE ENGLISH TO A SUPPER, WHICH WAS TO BE GIVEN THE NEXT DAY.",
+    "substitutions": [
+      "FORWARDED -> VOTED"
+    ],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": false,
+    "sample_wer": 0.023255813953488372,
+    "sample_cer": 0.02608695652173913
+  },
+  "6930-75918-0002": {
+    "ground_truth": "CONGRATULATIONS WERE POURED IN UPON THE PRINCESS EVERYWHERE DURING HER JOURNEY",
+    "prediction": "CONGRATULATIONS WERE POURED IN UPON THE PRINCESS EVERYWHERE DURING HER JOURNEY.",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0003": {
+    "ground_truth": "FROM THE RESPECT PAID HER ON ALL SIDES SHE SEEMED LIKE A QUEEN AND FROM THE ADORATION WITH WHICH SHE WAS TREATED BY TWO OR THREE SHE APPEARED AN OBJECT OF WORSHIP THE QUEEN MOTHER GAVE THE FRENCH THE MOST AFFECTIONATE RECEPTION FRANCE WAS HER NATIVE COUNTRY AND SHE HAD SUFFERED TOO MUCH UNHAPPINESS IN ENGLAND FOR ENGLAND TO HAVE MADE HER FORGET FRANCE",
+    "prediction": "FROM THE RESPECT PAID HER ON ALL SIDES, SHE SEEMED LIKE A QUEEN, AND FROM THE ADORATION WITH WHICH SHE WAS TREATED BY TWO OR THREE, SHE APPEARED AN OBJECT OF WORSHIP. THE QUEEN MOTHER GAVE THE FRENCH THE MOST AFFECTIONATE RECEPTION. FRANCE WAS HER NATIVE COUNTRY, AND SHE HAD SUFFERED TOO MUCH UNHAPPINESS IN ENGLAND FOR ENGLAND TO HAVE MADE HER FORGET FRANCE.",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0004": {
+    "ground_truth": "SHE TAUGHT HER DAUGHTER THEN BY HER OWN AFFECTION FOR IT THAT LOVE FOR A COUNTRY WHERE THEY HAD BOTH BEEN HOSPITABLY RECEIVED AND WHERE A BRILLIANT FUTURE OPENED BEFORE THEM",
+    "prediction": "SHE TAUGHT HER DAUGHTER, THEN, BY HER OWN AFFECTION FOR IT, THAT LOVE FOR A COUNTRY WHERE THEY HAD BOTH BEEN HOSPITABLY RECEIVED AND WHERE A BRILLIANT FUTURE OPENED FOR THEM.",
+    "substitutions": [
+      "BEFORE -> FOR"
+    ],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": false,
+    "sample_wer": 0.03225806451612903,
+    "sample_cer": 0.017341040462427744
+  },
+  "6930-75918-0005": {
+    "ground_truth": "THE COUNT HAD THROWN HIMSELF BACK ON HIS SEAT LEANING HIS SHOULDERS AGAINST THE PARTITION OF THE TENT AND REMAINED THUS HIS FACE BURIED IN HIS HANDS WITH HEAVING CHEST AND RESTLESS LIMBS",
+    "prediction": "THE COUNT HAD THROWN HIMSELF BACK ON HIS SEAT, LEANING HIS SHOULDERS AGAINST THE PARTITION OF THE TENT AND REMAINED THUS, HIS FACE BURIED IN HIS HANDS WITH HEAVING CHEST AND RESTLESS LIMBS.",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0006": {
+    "ground_truth": "THIS HAS INDEED BEEN A HARASSING DAY CONTINUED THE YOUNG MAN HIS EYES FIXED UPON HIS FRIEND",
+    "prediction": "THIS HAS INDEED BEEN A HARASSING DAY, CONTINUED THE YOUNG MAN, HIS EYES FIXED UPON HIS FRIEND.",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0007": {
+    "ground_truth": "YOU WILL BE FRANK WITH ME I ALWAYS AM",
+    "prediction": "YOU WILL BE FRANK WITH ME. I ALWAYS AM",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0008": {
+    "ground_truth": "CAN YOU IMAGINE WHY BUCKINGHAM HAS BEEN SO VIOLENT I SUSPECT",
+    "prediction": "CAN YOU IMAGINE WHY BUCKINGHAM HAS BEEN SO VIOLENT? I SUSPECT.",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0009": {
+    "ground_truth": "IT IS YOU WHO ARE MISTAKEN RAOUL I HAVE READ HIS DISTRESS IN HIS EYES IN HIS EVERY GESTURE AND ACTION THE WHOLE DAY",
+    "prediction": "IT IS YOU WHO ARE MISTAKEN, RAOUL. I HAVE READ HIS DISTRESS IN HIS EYES, IN HIS EVERY GESTURE AND ACTION THE WHOLE DAY.",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0010": {
+    "ground_truth": "I CAN PERCEIVE LOVE CLEARLY ENOUGH",
+    "prediction": "I CAN PERCEIVE LOVE CLEARLY ENOUGH.",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0011": {
+    "ground_truth": "I AM CONVINCED OF WHAT I SAY SAID THE COUNT",
+    "prediction": "I AM CONVINCED OF WHAT I SAY,\" SAID THE COUNT.",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0012": {
+    "ground_truth": "IT IS ANNOYANCE THEN",
+    "prediction": "IT IS ANNOYANCE THEN.",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0013": {
+    "ground_truth": "IN THOSE VERY TERMS I EVEN ADDED MORE",
+    "prediction": "IN THOSE VERY TERMS, I EVEN ADDED MORE.",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0014": {
+    "ground_truth": "BUT CONTINUED RAOUL NOT INTERRUPTED BY THIS MOVEMENT OF HIS FRIEND HEAVEN BE PRAISED THE FRENCH WHO ARE PRONOUNCED TO BE THOUGHTLESS AND INDISCREET RECKLESS EVEN ARE CAPABLE OF BRINGING A CALM AND SOUND JUDGMENT TO BEAR ON MATTERS OF SUCH HIGH IMPORTANCE",
+    "prediction": "BUT, CONTINUED RAO, NOT INTERRUPTED BY THIS MOVEMENT OF HIS FRIEND, HEAVEN BE PRAISED, THE FRENCH, WHO ARE PRONOUNCED TO BE THOUGHTLESS AND INDISCREET, RECKLESS EVEN, ARE CAPABLE OF BRINGING A CALM AND SOUND JUDGMENT TO BEAR ON MATTERS OF SUCH HIGH IMPORTANCE.",
+    "substitutions": [
+      "RAOUL -> RAO"
+    ],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": false,
+    "sample_wer": 0.023255813953488372,
+    "sample_cer": 0.007874015748031496
+  },
+  "6930-75918-0015": {
+    "ground_truth": "THUS IT IS THAT THE HONOR OF THREE IS SAVED OUR COUNTRY'S OUR MASTER'S AND OUR OWN",
+    "prediction": "THUS, IT IS THAT THE HONOR OF THREE IS SAVED, OUR COUNTRY, OUR MASTERS, AND OUR OWN.",
+    "substitutions": [
+      "MASTER -> MASTERS"
+    ],
+    "deletions": [
+      "S",
+      "S"
+    ],
+    "insertions": [],
+    "exact_match": false,
+    "sample_wer": 0.15789473684210525,
+    "sample_cer": 0.036585365853658534
+  },
+  "6930-75918-0016": {
+    "ground_truth": "YES I NEED REPOSE MANY THINGS HAVE AGITATED ME TO DAY BOTH IN MIND AND BODY WHEN YOU RETURN TO MORROW I SHALL NO LONGER BE THE SAME MAN",
+    "prediction": "YES, I NEED REPOSE. MANY THINGS HAVE AGITATED ME TODAY, BOTH IN MIND AND BODY. WHEN YOU RETURN TOMORROW, I SHALL NO LONGER BE THE SAME MAN.",
+    "substitutions": [
+      "TO -> TODAY",
+      "TO -> TOMORROW"
+    ],
+    "deletions": [
+      "DAY",
+      "MORROW"
+    ],
+    "insertions": [],
+    "exact_match": false,
+    "sample_wer": 0.13793103448275862,
+    "sample_cer": 0.014814814814814815
+  },
+  "6930-75918-0017": {
+    "ground_truth": "BUT IN THIS FRIENDLY PRESSURE RAOUL COULD DETECT THE NERVOUS AGITATION OF A GREAT INTERNAL CONFLICT",
+    "prediction": "BUT IN THIS FRIENDLY PRESSURE, RAOUL COULD DETECT THE NERVOUS AGITATION OF A GREAT INTERNAL CONFLICT.",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0018": {
+    "ground_truth": "THE NIGHT WAS CLEAR STARLIT AND SPLENDID THE TEMPEST HAD PASSED AWAY AND THE SWEET INFLUENCES OF THE EVENING HAD RESTORED LIFE PEACE AND SECURITY EVERYWHERE",
+    "prediction": "THE NIGHT WAS CLEAR, STARLIT AND SPLENDID. THE TEMPEST HAD PASSED AWAY, AND THE SWEET INFLUENCES OF THE EVENING HAD RESTORED LIFE, PEACE, AND SECURITY EVERYWHERE.",
+    "substitutions": [],
+    "deletions": [],
+    "insertions": [],
+    "exact_match": true,
+    "sample_wer": 0.0,
+    "sample_cer": 0.0
+  },
+  "6930-75918-0019": {
+    "ground_truth": "UPON THE LARGE SQUARE IN FRONT OF THE HOTEL THE SHADOWS OF THE TENTS INTERSECTED BY THE GOLDEN MOONBEAMS FORMED AS IT WERE A HUGE MOSAIC OF JET AND YELLOW FLAGSTONES",
+    "prediction": "UPON THE LARGE SQUARE IN FRONT OF THE HOTEL, THE SHADOWS OF THE TENTS INTERSECTED BY THE GOLDEN MOON BEAMS FORMED AS IT WERE A HUGE MOSAIC OF JET AND YELLOW FLAGSTONES.",
+    "substitutions": [
+      "MOONBEAMS -> MOON"
+    ],
+    "deletions": [],
+    "insertions": [
+      "BEAMS"
+    ],
+    "exact_match": false,
+    "sample_wer": 0.06451612903225806,
+    "sample_cer": 0.006060606060606061
+  }
+}
